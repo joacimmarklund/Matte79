@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>∑</text></svg>">
+<title>För lärare – Matematik åk 7–9</title>
+</head>
+<body>
+<main class="wrap">
+<div class="brod"><a href="index.html">Start</a> › För lärare</div>
+<h1>För lärare</h1>
+<p class="ingress">Kursen består av <b id="antal"></b> interaktiva lektioner som tillsammans täcker det centrala innehållet i Lgr22, matematik årskurs 7–9. Den kan användas som självstudiematerial, som komplement till ett läromedel eller för repetition inför nationella prov.</p>
+<section class="sektion"><h2>Upplägg</h2>
+<ul>
+<li><b>Sju moduler</b> som följer kursplanens kunskapsområden: taluppfattning, algebra, geometri, samband och förändring, sannolikhet och statistik, problemlösning och programmering.</li>
+<li><b>Varje lektion</b> har genomgång, lösta exempel, en interaktiv laboration, slumpade övningar på tre nivåer med ledtrådar och lösningar, sammanfattning och ordlista.</li>
+<li><b>Nivåerna</b> motsvarar ungefär betygsstegen E, C och A. Uppgifterna genereras slumpmässigt, så eleverna kan öva obegränsat.</li>
+<li><b>Diagnos och självtest</b> finns för varje modul, och ett slutprov för hela kursen.</li>
+<li><b>Programmering</b> sker i riktig Python direkt i webbläsaren (Pyodide). Uppdragen rättas automatiskt.</li>
+<li><b>Uppgiftsblad</b> med facit kan skrivas ut från varje lektion och från proven.</li>
+<li>Lektion 2.7 är en <b>fördjupning</b> som går något längre än kursplanen (kvadreringsregler och ekvationssystem).</li>
+</ul>
+<div class="obs">Elevernas framsteg sparas lokalt i webbläsaren (localStorage). Inga uppgifter skickas någonstans, och läraren kan därför inte se elevernas resultat. Be gärna eleverna visa kursöversikten eller lämna in utskrivna uppgiftsblad.</div>
+</section>
+<section class="sektion"><h2>Koppling till Lgr22</h2>
+<p>Koderna nedan är egna förkortade sammanfattningar av punkterna i det centrala innehållet för årskurs 7–9. Se Skolverkets kursplan i matematik för de exakta formuleringarna.</p>
+<div id="tackning"></div></section>
+<section class="sektion"><h2>Matris: lektioner och centralt innehåll</h2><div id="matris"></div></section>
+<section class="sektion"><h2>Förslag på fördelning över årskurserna</h2><p>Fördelningen följer en vanlig progression i läromedel. Den är ett förslag – ordningen kan anpassas.</p><div id="plan"></div></section>
+<section class="sektion"><h2>Tips för undervisningen</h2>
+<ul>
+<li>Använd laborationen i <i>Utforska</i> gemensamt på tavlan och låt eleverna formulera hypoteser innan ni drar i reglagen.</li>
+<li>Låt eleverna göra modulens diagnos först och använd resultatet för att gruppera eller individanpassa.</li>
+<li>Startsidan <i>Matematikens hjältar</i> kan användas som ingång till samtal om matematikens historia och om att matematik har utvecklats i många kulturer.</li>
+<li>Fermiproblemen (6.3) och modelleringslektionen (6.2) passar för muntlig redovisning och gruppdiskussion.</li>
+</ul></section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script src="kurs.js"></script>
+<script src="data-m1.js"></script>
+<script src="data-m2.js"></script>
+<script src="data-m3.js"></script>
+<script src="data-m4.js"></script>
+<script src="data-m5.js"></script>
+<script src="data-m6.js"></script>
+<script src="data-m7.js"></script>
+<script>visaLarare();</script>
+</body>
+</html>

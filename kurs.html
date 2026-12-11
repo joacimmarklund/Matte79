@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>∑</text></svg>">
+<title>Kursöversikt – Matematik åk 7–9</title>
+</head>
+<body>
+<main class="wrap">
+<div class="brod"><a href="index.html">Start</a> › Kursen</div>
+<h1>Matematik åk 7–9 – kursöversikt</h1>
+<p class="ingress">En interaktiv kurs med 43 lektioner i sju moduler som täcker hela det centrala innehållet i Lgr22 för årskurs 7–9.</p>
+<div class="kort"><h2 style="margin-top:0">Dina framsteg</h2><div id="total"></div><p id="slut" style="margin-bottom:0"></p></div>
+<details class="kort"><summary style="cursor:pointer;font-weight:700;font-size:1.1rem">Så fungerar kursen</summary>
+<ol>
+<li><b>Gör diagnosen</b> innan du börjar en modul. Den visar vad du redan kan.</li>
+<li><b>Arbeta med lektionerna.</b> Varje lektion har en genomgång, lösta exempel, en interaktiv del att utforska och övningar på tre nivåer.</li>
+<li><b>Öva tills lektionen är klar</b> – 3 rätt på nivå 1 och 2 rätt på nivå 2. Klarar du en uppgift på nivå 3 får du en stjärna ★.</li>
+<li><b>Gör självtestet</b> när modulen är klar, och till sist <b>slutprovet</b>.</li>
+</ol>
+<p>Nivåerna motsvarar ungefär betygen E, C och A. Lektionerna är märkta med den årskurs där de brukar ingå, men du kan arbeta i den ordning du vill. Symboler: ○ inte påbörjad · ◐ påbörjad · ● klar · ★ klar med utmaning.</p>
+<p>Framstegen sparas bara i den här webbläsaren på den här enheten.</p>
+</details>
+<div class="modulgrid" id="moduler"></div>
+<div class="kort"><h2 style="margin-top:0">Slutprov</h2><p>Slutprovet har tre uppgifter från varje modul – en på varje nivå.</p><a class="knapp gron" href="prov.html?typ=slutprov">Gör slutprovet</a> <a class="knapp ljus" href="formler.html">Formelsamling</a> <a class="knapp ljus" href="ordlista.html">Ordlista</a></div>
+<p><button class="knapp ljus liten" id="nollstall" type="button">Nollställ mina framsteg</button></p>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script src="kurs.js"></script>
+<script src="data-m1.js"></script>
+<script src="data-m2.js"></script>
+<script src="data-m3.js"></script>
+<script src="data-m4.js"></script>
+<script src="data-m5.js"></script>
+<script src="data-m6.js"></script>
+<script src="data-m7.js"></script>
+<script>visaKurs();</script>
+</body>
+</html>

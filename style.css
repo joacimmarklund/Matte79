@@ -1,0 +1,133 @@
+/* Matematik åk 7–9 – gemensam stil */
+:root{
+  --bg:#f7f8fc; --yta:#ffffff; --text:#0f172a; --dampad:#475569; --linje:#e2e8f0;
+  --bla:#2563eb; --bla2:#dbeafe; --rod:#dc2626; --gron:#16a34a; --gron2:#dcfce7; --orange:#ea580c;
+  --lila:#7c3aed; --gul:#fef9c3; --radie:14px; --skugga:0 2px 10px rgba(15,23,42,.07);
+  --m1:#2563eb; --m2:#7c3aed; --m3:#0d9488; --m4:#ea580c; --m5:#db2777; --m6:#16a34a; --m7:#475569;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;font-size:17px}
+a{color:var(--bla)}
+h1,h2,h3{line-height:1.25}
+h1{font-size:2rem;margin:.2em 0 .3em}
+h2{font-size:1.45rem;margin:1.6em 0 .6em}
+h3{font-size:1.15rem;margin:1.2em 0 .4em}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px}
+/* sidhuvud */
+.topp{background:#0f172a;color:#fff;position:sticky;top:0;z-index:20}
+.topp .wrap{display:flex;align-items:center;gap:18px;flex-wrap:wrap;min-height:56px}
+.topp a{color:#e2e8f0;text-decoration:none;font-size:.95rem;padding:4px 2px}
+.topp a:hover,.topp a.aktiv{color:#fff;border-bottom:2px solid #60a5fa}
+.topp .logo{font-weight:700;color:#fff;font-size:1.05rem;margin-right:auto}
+.fot{margin:60px 0 0;padding:26px 0;color:var(--dampad);font-size:.85rem;border-top:1px solid var(--linje)}
+/* kort */
+.kort{background:var(--yta);border:1px solid var(--linje);border-radius:var(--radie);padding:20px 22px;box-shadow:var(--skugga);margin:16px 0}
+.sektion{background:var(--yta);border:1px solid var(--linje);border-radius:var(--radie);padding:6px 24px 22px;box-shadow:var(--skugga);margin:22px 0}
+.sektion>h2{display:flex;align-items:center;gap:10px}
+.sektion>h2 .nr{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--bla2);color:var(--bla);font-size:1rem}
+.bricka{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:#eef2ff;color:#3730a3;margin:2px 4px 2px 0;white-space:nowrap}
+.bricka.ak{background:#fef3c7;color:#92400e}
+.bricka.mod{color:#fff}
+.bricka.fd{background:#fce7f3;color:#9d174d}
+.knapp{display:inline-block;border:0;border-radius:10px;padding:9px 16px;font:inherit;font-size:.95rem;cursor:pointer;background:var(--bla);color:#fff;text-decoration:none;margin:4px 6px 4px 0;transition:filter .15s}
+.knapp:hover{filter:brightness(1.1)}
+.knapp.ljus{background:#e2e8f0;color:var(--text)}
+.knapp.gron{background:var(--gron)}
+.knapp.liten{padding:5px 11px;font-size:.85rem}
+.knapp:disabled{opacity:.5;cursor:default}
+.brod{font-size:.9rem;color:var(--dampad);margin-top:18px}
+.brod a{color:var(--dampad)}
+.ingress{font-size:1.08rem;color:#334155}
+/* exempel */
+details.ex{border:1px solid var(--linje);border-radius:10px;padding:10px 14px;margin:10px 0;background:#fbfcff}
+details.ex summary{cursor:pointer;font-weight:600;color:var(--bla)}
+.ex .fraga{margin-bottom:6px}
+.lösning,.losn{background:#f8fafc;border-left:4px solid var(--bla);padding:8px 14px;margin-top:8px;border-radius:0 8px 8px 0}
+.tips{background:var(--gul);border-left:4px solid #eab308;padding:8px 14px;border-radius:0 8px 8px 0;margin:10px 0}
+.obs{background:#fff7ed;border-left:4px solid var(--orange);padding:8px 14px;border-radius:0 8px 8px 0;margin:10px 0}
+.ruta{background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:10px 16px;margin:12px 0}
+/* widget */
+.widget{border:1px solid var(--linje);border-radius:12px;padding:14px;background:#fcfdff}
+.widget .instr{margin:0 0 10px;color:#334155}
+.reglage{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px 18px;margin-bottom:8px}
+.reglage label{font-size:.9rem;color:var(--dampad);display:block}
+.reglage label b{color:var(--text)}
+.reglage input[type=range]{width:100%;accent-color:var(--bla)}
+.widget canvas{width:100%;height:auto;display:block;border-radius:8px;background:#fff;border:1px solid #eef2f7;margin:6px 0;touch-action:none}
+.widget .ut{font-size:1rem;margin-top:6px}
+.widget .knappar{margin:4px 0}
+/* övning */
+.ovning .flikar{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 14px}
+.ovning .flik{border:1px solid var(--linje);background:#fff;border-radius:99px;padding:6px 14px;cursor:pointer;font:inherit;font-size:.9rem}
+.ovning .flik.aktiv{background:var(--bla);border-color:var(--bla);color:#fff}
+.uppgift{font-size:1.08rem;margin:6px 0 12px;min-height:2em}
+.svar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:8px}
+.svar input[type=text]{font:inherit;padding:8px 10px;border:2px solid #cbd5e1;border-radius:9px;width:200px;max-width:100%}
+.svar input[type=text]:focus{outline:none;border-color:var(--bla)}
+.svar .falt{display:flex;align-items:center;gap:6px}
+.svar .falt input{width:120px}
+.alt{display:flex;flex-direction:column;gap:6px;width:100%}
+.alt button{text-align:left;font:inherit;background:#fff;border:2px solid #cbd5e1;border-radius:9px;padding:8px 12px;cursor:pointer}
+.alt button.vald{border-color:var(--bla);background:var(--bla2)}
+.aterkoppling{min-height:1.6em;margin:8px 0;font-weight:600}
+.aterkoppling.ratt{color:var(--gron)}
+.aterkoppling.fel{color:var(--rod)}
+.statistik{font-size:.88rem;color:var(--dampad);margin-top:10px}
+.pre,pre.kodvisning{background:#0f172a;color:#e2e8f0;padding:10px 14px;border-radius:8px;font-family:ui-monospace,Consolas,monospace;font-size:.92rem;overflow-x:auto;white-space:pre}
+/* formler & ord */
+ul.formler{list-style:none;padding:0;margin:0}
+ul.formler li{padding:7px 0;border-bottom:1px dashed var(--linje)}
+dl.ord dt{font-weight:700;margin-top:8px}
+dl.ord dd{margin:0 0 4px 0;color:#334155}
+.hjalte{display:flex;gap:16px;align-items:center;background:linear-gradient(135deg,#eef2ff,#fdf4ff);border-radius:var(--radie);padding:14px 18px;margin:22px 0;border:1px solid #e0e7ff}
+.hjalte svg{flex:0 0 auto}
+.navrad{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:26px 0}
+/* kursöversikt */
+.modulgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px}
+.modul{background:#fff;border-radius:var(--radie);border:1px solid var(--linje);box-shadow:var(--skugga);overflow:hidden}
+.modul .huvud{color:#fff;padding:14px 18px}
+.modul .huvud h3{margin:0;font-size:1.1rem}
+.modul .huvud small{opacity:.9}
+.modul ol{margin:0;padding:10px 18px 4px 40px}
+.modul ol li{margin:3px 0;font-size:.95rem}
+.modul ol a{text-decoration:none;color:var(--text)}
+.modul ol a:hover{color:var(--bla);text-decoration:underline}
+.modul .fot2{padding:8px 18px 14px;display:flex;flex-wrap:wrap;gap:4px}
+.st{display:inline-block;width:1.2em;text-align:center}
+.matare{height:10px;background:#e2e8f0;border-radius:99px;overflow:hidden}
+.matare>div{height:100%;background:linear-gradient(90deg,#22c55e,#16a34a)}
+/* prov */
+.provfraga{border:1px solid var(--linje);border-radius:12px;padding:12px 16px;margin:12px 0;background:#fff}
+.provfraga.ratt{border-color:#86efac;background:#f0fdf4}
+.provfraga.fel{border-color:#fca5a5;background:#fef2f2}
+.provfraga .nr{font-weight:700;color:var(--dampad);font-size:.9rem}
+/* tabeller */
+table.tab{border-collapse:collapse;width:100%;font-size:.9rem}
+table.tab th,table.tab td{border:1px solid var(--linje);padding:5px 8px;text-align:left}
+table.tab th{background:#f1f5f9}
+table.tab td.c{text-align:center}
+.tabell-wrap{overflow-x:auto}
+/* python */
+textarea.kod{width:100%;min-height:170px;font-family:ui-monospace,Consolas,monospace;font-size:.95rem;padding:10px;border-radius:8px;border:2px solid #cbd5e1;background:#0b1220;color:#e2e8f0;line-height:1.45;tab-size:4}
+pre.pyut{background:#111827;color:#a7f3d0;min-height:2.4em;padding:8px 12px;border-radius:8px;white-space:pre-wrap;font-size:.9rem;margin:6px 0}
+pre.pyut.fel{color:#fca5a5}
+.uppdrag{border:1px dashed #94a3b8;border-radius:12px;padding:10px 16px;margin:14px 0}
+/* sök */
+input.sok{font:inherit;padding:9px 12px;border:2px solid #cbd5e1;border-radius:10px;width:100%;max-width:420px}
+/* utskrift */
+#utskrift{display:none}
+@media print{
+  .topp,.fot,.navrad,.knapp{display:none!important}
+  body{background:#fff;font-size:12pt}
+  .sektion,.kort{box-shadow:none;border:none}
+  body.skriv>*:not(#utskrift){display:none!important}
+  body.skriv #utskrift{display:block}
+  .sidbrytning{page-break-before:always}
+  #utskrift ol li{margin-bottom:1.6em}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  h1{font-size:1.6rem}
+  .sektion{padding:4px 14px 16px}
+}
