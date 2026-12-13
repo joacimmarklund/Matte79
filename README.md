@@ -39,3 +39,12 @@ Kursen är helt statisk och behöver inget byggsteg. KaTeX och Pyodide laddas fr
 | `data-m1.js` … `data-m7.js` | Innehållet i modulerna |
 | `python.js` | Python-miljön |
 | `style.css` | Gemensam stil |
+
+## Kursen som app (PWA)
+Kursen kan installeras som en app och fungerar sedan utan internet. Python-delen kräver internet första gången den används.
+- **iPhone/iPad:** öppna kursen i Safari → Dela → *Lägg till på hemskärmen*.
+- **Android:** öppna kursen i Chrome och tryck på *Installera app* (eller på knappen *📲 Installera appen* på startsidan).
+- **Dator:** öppna kursen i Chrome eller Edge och klicka på installera-ikonen i adressfältet.
+
+Appfilerna är `manifest.json`, `sw.js`, `app.js` och ikonerna (`*.png`).
+**När du ändrar något i kursen:** öka `VERSION` i `sw.js` (till exempel `matte79-v2`). Då hämtar de installerade apparna de nya filerna.

@@ -5,7 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
 <link rel="stylesheet" href="style.css">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>∑</text></svg>">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1e1b4b">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Matte 7–9">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="icon" type="image/png" href="favicon.png"><text y='.9em' font-size='90'>∑</text></svg>">
 <title>Matematikens hjältar – Matematik åk 7–9</title>
 <style>
 .hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 20% 10%,#312e81 0%,#1e1b4b 45%,#0b1020 100%);color:#fff;min-height:520px;padding:56px 0 40px}
@@ -57,7 +64,7 @@ dialog#dialog::backdrop{background:rgba(15,23,42,.65)}
   <div class="wrap">
     <h1>Matematikens hjältar</h1>
     <p class="under">Möt fjorton matematiker som har format det du lär dig på högstadiet – från Pythagoras till Sofia Kovalevskaja. Klicka på en formel eller ett porträtt och prova själv!</p>
-    <div class="cta"><a class="knapp" href="kurs.html">Starta kursen →</a> <a class="knapp ljus" href="#spelet">Spela "Vem är vem?"</a></div>
+    <div class="cta"><a class="knapp" href="kurs.html">Starta kursen →</a> <a class="knapp ljus" href="#spelet">Spela "Vem är vem?"</a> <button class="knapp gron installera" type="button" hidden onclick="installeraApp()">📲 Installera appen</button></div>
   </div>
 </section>
 <main class="wrap">
@@ -83,6 +90,7 @@ dialog#dialog::backdrop{background:rgba(15,23,42,.65)}
 
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<script src="app.js"></script>
 <script src="kurs.js"></script>
 <script src="hjaltar.js"></script>
 <script>byggStartsida();</script>
