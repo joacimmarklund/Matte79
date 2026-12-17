@@ -1,6 +1,6 @@
 /* sw.js – gör kursen installerbar och användbar utan internet.
    Höj VERSION när du ändrat i kursens filer, så hämtar appen de nya filerna. */
-var VERSION = 'matte79-v1';
+var VERSION = 'matte79-v2';
 var KATEX = 'https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/';
 var FILER = [
   './', 'index.html', 'kurs.html', 'lektion.html', 'prov.html', 'formler.html', 'ordlista.html', 'larare.html',
@@ -16,7 +16,7 @@ self.addEventListener('install', function (e) {
 
 self.addEventListener('activate', function (e) {
   e.waitUntil(caches.keys().then(function (nycklar) {
-    return Promise.all(nycklar.filter(function (k) { return k !== VERSION; }).map(function (k) { return caches.delete(k); }));
+    return Promise.all(nycklar.filter(function (k) { return k.indexOf('matte79-') === 0 && k !== VERSION; }).map(function (k) { return caches.delete(k); }));
   }).then(function () { return self.clients.claim(); }));
 });
 
